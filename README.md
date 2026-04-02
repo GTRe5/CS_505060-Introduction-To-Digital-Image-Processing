@@ -1,1 +1,1 @@
-# CS_505060-Introduction-To-Digital-Image-Processing
+# CS_505060-Introduction-to-Digital-Image-Processing
